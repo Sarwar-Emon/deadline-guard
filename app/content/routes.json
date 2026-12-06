@@ -1,0 +1,404 @@
+{
+  "title": "Green card routes",
+  "intro": "There is more than one way to a green card. Each route has a different door: some need an employer, some you can open yourself, and some depend on your family. Read the routes, compare them, then talk to an immigration lawyer about the ones that look close to you.",
+  "last_reviewed": "2026-11-26",
+  "disclaimer": "This is general information, not legal advice. It does not say you qualify for anything. Rules, fees and wait times change. Before you file anything, talk to a licensed immigration attorney.",
+  "groups": [
+    {"id": "green_card", "title": "Green card routes", "note": "These lead to permanent residence."},
+    {"id": "work_visa", "title": "Work visa that can help", "note": "Not a green card. It is a work permit that some people use while they build a green card case."}
+  ],
+  "compare_columns": [
+    {"key": "who_files", "label": "Who files"},
+    {"key": "job_offer", "label": "Job offer needed?"},
+    {"key": "perm", "label": "PERM (labor certification)?"},
+    {"key": "main_proof", "label": "Main proof"},
+    {"key": "wait", "label": "What decides the wait"},
+    {"key": "big_risk", "label": "Biggest risk"}
+  ],
+  "routes": [
+    {
+      "id": "eb1a",
+      "group": "green_card",
+      "name": "EB-1A: Extraordinary ability",
+      "short": "For people at the top of their field. You can file for yourself.",
+      "fits": "A researcher or professional with strong, well-documented recognition: published and cited work, invited reviews, awards, press, or important contributions. It is a very high bar, and most students are not ready for it right after a master's degree.",
+      "requirements": [
+        "You show lasting national or international recognition in science, arts, education, business or sports.",
+        "You either show a one-time major award, or meet at least 3 of 10 listed types of evidence (for example: awards, press about you, judging other people's work, original contributions of major importance, scholarly articles, a leading role in respected organizations).",
+        "You show you are coming to the US to keep working in your field. A job offer is not required."
+      ],
+      "who_files": "You (self-petition), or an employer.",
+      "steps": [
+        "Collect proof for each type of evidence you plan to use.",
+        "File Form I-140 with USCIS.",
+        "USCIS first counts the evidence, then looks at all of it together to decide if you are really at the top of your field.",
+        "When a visa number is available for your birth country, file I-485 (inside the US) or go through a US consulate."
+      ],
+      "timeline": "USCIS can take months to decide. After approval, the wait for a visa number depends mostly on your birth country (see the Visa Bulletin).",
+      "risks": [
+        "Meeting 3 boxes is not enough on its own. The second look at the whole case is where many cases fail.",
+        "Weak or thin evidence gets a request for more evidence or a denial. Filing too early can cost money and time.",
+        "Past denials stay on record for future filings."
+      ],
+      "ask_a_lawyer": [
+        "Which of the 10 types of evidence could I honestly meet today, and which could I build in 1 to 2 years?",
+        "Is it better for me to wait, or to file EB-2 NIW now?"
+      ],
+      "compare": {
+        "who_files": "You or an employer",
+        "job_offer": "No",
+        "perm": "No",
+        "main_proof": "3 of 10 evidence types (or a major award), then the whole case",
+        "wait": "Birth country backlog",
+        "big_risk": "Very high bar"
+      },
+      "sources": [
+        {"title": "USCIS: Employment-Based Immigration, First Preference EB-1", "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1"},
+        {"title": "USCIS: Options for STEM professionals", "url": "https://www.uscis.gov/working-in-the-united-states/options-for-alien-stem-professionals-to-work-in-the-united-states"},
+        {"title": "USCIS: Form I-140 instructions", "url": "https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "eb1b",
+      "group": "green_card",
+      "name": "EB-1B: Outstanding professor or researcher",
+      "short": "For recognized researchers with a permanent research or teaching job offer.",
+      "fits": "A researcher with at least 3 years of research or teaching experience, who is recognized internationally, and who has a permanent job offer from a university, research institution or some private research employers.",
+      "requirements": [
+        "At least 3 years of experience in teaching or research in your area.",
+        "You are recognized internationally as outstanding. You show at least 2 of 6 listed types of evidence (for example: major prizes, membership in groups that need outstanding achievement, published material about your work, judging others' work, original research, authored scholarly books or articles).",
+        "A permanent job offer: a tenured or tenure-track teaching job, or a comparable research job, at a university or research institution. Some private employers with a research department can also qualify."
+      ],
+      "who_files": "Your employer. You cannot file this one yourself.",
+      "steps": [
+        "Your employer confirms the job meets the rules.",
+        "Employer files Form I-140 with your evidence.",
+        "When a visa number is available, you file I-485 (inside the US) or go through a US consulate."
+      ],
+      "timeline": "No labor certification step, so it is faster to start than PERM. The visa number wait depends on your birth country.",
+      "risks": [
+        "It needs an employer who is ready to sponsor you, and the job must be permanent or tenure-track type.",
+        "The evidence standard is still high.",
+        "If you change jobs before the green card, the case can be affected."
+      ],
+      "ask_a_lawyer": [
+        "Would my future employer's job count as a permanent research position?",
+        "Is my record strong enough for EB-1B, or should we plan EB-2 NIW first?"
+      ],
+      "compare": {
+        "who_files": "Employer",
+        "job_offer": "Yes, permanent research or teaching",
+        "perm": "No",
+        "main_proof": "3+ years experience, 2 of 6 evidence types",
+        "wait": "Birth country backlog",
+        "big_risk": "Needs a sponsoring employer"
+      },
+      "sources": [
+        {"title": "USCIS: Employment-Based Immigration, First Preference EB-1", "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1"},
+        {"title": "USCIS: Form I-140 instructions", "url": "https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf"},
+        {"title": "USCIS memo: permanent offer for outstanding researchers (2006)", "url": "https://www.uscis.gov/sites/default/files/document/memos/eb1visa060606.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "eb1c",
+      "group": "green_card",
+      "name": "EB-1C: Multinational manager or executive",
+      "short": "For managers who already worked abroad for a company that has a US branch.",
+      "fits": "Mostly not for new graduates. It fits a person who was a manager or executive at a company outside the US and is moving to a related US company.",
+      "requirements": [
+        "You worked for a related company outside the US for at least 1 year in the 3 years before you came.",
+        "You will work in the US in a manager or executive role for the same company group.",
+        "The US employer and the foreign company must be related (for example parent, branch or subsidiary)."
+      ],
+      "who_files": "Your employer.",
+      "steps": [
+        "Employer shows the company relationship and your management role.",
+        "Employer files Form I-140.",
+        "When a visa number is available, you file I-485 or go through a US consulate."
+      ],
+      "timeline": "No labor certification. The wait for a visa number depends on your birth country.",
+      "risks": [
+        "Most students and new graduates do not have the required past work.",
+        "Titles are not enough. USCIS looks at what you really do."
+      ],
+      "ask_a_lawyer": [
+        "Does my past work abroad count as managerial or executive work?"
+      ],
+      "compare": {
+        "who_files": "Employer",
+        "job_offer": "Yes",
+        "perm": "No",
+        "main_proof": "1 year abroad as manager in last 3 years",
+        "wait": "Birth country backlog",
+        "big_risk": "Rarely fits students"
+      },
+      "sources": [
+        {"title": "USCIS: Employment-Based Immigration, First Preference EB-1", "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1"},
+        {"title": "USCIS: Form I-140 instructions", "url": "https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "niw",
+      "group": "green_card",
+      "name": "EB-2 NIW: National Interest Waiver",
+      "short": "No employer needed. You argue that your work is important to the US.",
+      "fits": "A person with a master's degree or higher whose planned work (for example in AI, health, security, or another important area) can be shown to matter beyond one employer. Researchers often look at this route first because you can file for yourself.",
+      "requirements": [
+        "First, you qualify for EB-2: an advanced degree (a master's or higher, or a bachelor's plus 5 years of progressive experience), or exceptional ability.",
+        "Then you meet the three-part test from the case Matter of Dhanasar: (1) your planned work has substantial merit and national importance; (2) you are well positioned to carry it out; (3) on balance, it benefits the US to skip the job offer and labor certification.",
+        "USCIS decides this with discretion. Meeting the words is not a guarantee."
+      ],
+      "who_files": "You (self-petition), or an employer.",
+      "steps": [
+        "Write a clear plan for what you will do in the US, and why it matters nationally.",
+        "Collect evidence: degrees, publications, citations, reviews, letters from experts, proof of your progress.",
+        "File Form I-140 with USCIS.",
+        "When a visa number is available for your birth country, file I-485 (inside the US) or go through a US consulate."
+      ],
+      "timeline": "USCIS review takes months. After approval, the visa number wait can be short for some countries and many years for others (see the Visa Bulletin).",
+      "risks": [
+        "Denials happen often when the plan is vague or only about your own career.",
+        "A plan that says 'I will work as a software engineer' is usually too general.",
+        "Approval of the I-140 does not give you a green card by itself. You still wait for your priority date."
+      ],
+      "ask_a_lawyer": [
+        "Is my planned work specific and important enough for prong 1?",
+        "What evidence of my record would help most, and what can I still build?",
+        "Should I use premium processing, and when should I file I-485?"
+      ],
+      "compare": {
+        "who_files": "You or an employer",
+        "job_offer": "No (waived)",
+        "perm": "No (waived)",
+        "main_proof": "Advanced degree + 3-part Dhanasar test",
+        "wait": "Birth country backlog",
+        "big_risk": "Discretionary, vague plans get denied"
+      },
+      "sources": [
+        {"title": "USCIS: Green Card for Employment-Based Immigrants", "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-employment-based-immigrants"},
+        {"title": "USCIS: Form I-140 instructions", "url": "https://www.uscis.gov/sites/default/files/document/forms/i-140instr.pdf"},
+        {"title": "USCIS Appeals Office sample NIW decisions (Dhanasar test explained)", "url": "https://www.uscis.gov/sites/default/files/err/B5%20-%20Members%20of%20the%20Professions%20holding%20Advanced%20Degrees%20or%20Aliens%20of%20Exceptional%20Ability/Decisions_Issued_in_2026/JAN302026_02B5203.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "perm",
+      "group": "green_card",
+      "name": "PERM: Employer sponsorship (EB-2 or EB-3)",
+      "short": "The classic route. Your employer proves no qualified US worker took the job.",
+      "fits": "Anyone with a US employer who is willing to sponsor, including people on OPT, STEM OPT or H-1B. It is the most common route for software engineers.",
+      "requirements": [
+        "A full-time permanent job offer from a US employer who agrees to sponsor you.",
+        "The employer pays at least the wage set by the Department of Labor (the prevailing wage).",
+        "The employer tests the US job market and finds no qualified US worker who wants the job.",
+        "You meet the job requirements. EB-2 needs an advanced degree (or equivalent); EB-3 covers skilled workers and professionals."
+      ],
+      "who_files": "Your employer, with its attorney. You do not file the PERM yourself.",
+      "steps": [
+        "Employer asks the Department of Labor for a prevailing wage.",
+        "Employer runs the required recruitment to test the job market.",
+        "Employer files the labor certification (Form ETA-9089) with the Department of Labor.",
+        "After it is certified, the employer files Form I-140 with USCIS.",
+        "When your priority date is current, you file I-485 (inside the US) or go through a US consulate."
+      ],
+      "timeline": "Each step takes months, and the DOL processing times change. The last wait for a visa number depends on your birth country.",
+      "risks": [
+        "You depend on your employer. If you leave, you may lose progress. Ask what the company policy is before you rely on it.",
+        "The employer decides when to start. Some wait until you have been there a while.",
+        "The Department of Labor has proposed changes to PERM. A proposed rule is not final, so check the Federal Register for its status."
+      ],
+      "ask_a_lawyer": [
+        "When will my employer start PERM, and who pays?",
+        "What happens to my case if I change jobs?"
+      ],
+      "compare": {
+        "who_files": "Employer (you cannot self-file)",
+        "job_offer": "Yes, permanent",
+        "perm": "Yes",
+        "main_proof": "Employer shows no qualified US worker; you meet job requirements",
+        "wait": "Birth country backlog",
+        "big_risk": "You depend on one employer"
+      },
+      "sources": [
+        {"title": "US Department of Labor: PERM", "url": "https://foreignlaborcert.doleta.gov/perm_detail.cfm"},
+        {"title": "USCIS: Permanent Workers", "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers"},
+        {"title": "Federal Register: DOL proposed rule on the PERM program", "url": "https://public-inspection.federalregister.gov/2026-23370.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "marriage",
+      "group": "green_card",
+      "name": "Marriage to a US citizen",
+      "short": "A green card through a real marriage to a US citizen. No yearly cap for spouses of citizens.",
+      "fits": "A person who is legally married to a US citizen, in a real marriage. This page is only about the legal process. It is not advice to marry for papers.",
+      "requirements": [
+        "You are the legal spouse of a US citizen. (Spouses of green card holders follow a different route with waiting lines.)",
+        "The marriage is real. You must be able to show a shared life with real documents.",
+        "The US citizen spouse signs an Affidavit of Support (Form I-864) showing enough income to support you.",
+        "If you are in the US, your own immigration history is checked too. Ask a lawyer how your situation applies."
+      ],
+      "who_files": "Your US citizen spouse files Form I-130. If you are in the US, you usually file Form I-485 with it.",
+      "steps": [
+        "Your spouse files Form I-130, with proof of the marriage.",
+        "If you are in the US and eligible, you file Form I-485 at the same time. If you are outside the US, the case goes through a US consulate.",
+        "Your spouse files Form I-864. You complete the medical exam.",
+        "Attend the interview.",
+        "If you were married less than 2 years when approved, your green card is conditional for 2 years. You and your spouse then file Form I-751 in the 90 days before it expires."
+      ],
+      "timeline": "Processing times vary by USCIS office. Check the USCIS processing times page. There is no yearly cap wait for spouses of US citizens.",
+      "risks": [
+        "Marriage fraud is a federal crime: up to 5 years in prison and a fine up to $250,000, plus removal from the US. It applies to both people.",
+        "A marriage that is less than 2 years old gets extra care, and the green card starts as conditional.",
+        "Missing the I-751 window can end your status."
+      ],
+      "ask_a_lawyer": [
+        "Can I file I-485 inside the US given my status history?",
+        "What evidence of our shared life should we keep?",
+        "Can I keep working while the case is pending?"
+      ],
+      "compare": {
+        "who_files": "Your US citizen spouse (plus you)",
+        "job_offer": "No",
+        "perm": "No",
+        "main_proof": "Real marriage with documents",
+        "wait": "No yearly cap for spouses of citizens; USCIS processing time",
+        "big_risk": "Fraud is a federal crime; conditional card in first 2 years"
+      },
+      "sources": [
+        {"title": "USCIS: Green Card for Immediate Relatives of U.S. Citizen", "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immediate-relatives-of-us-citizen"},
+        {"title": "USCIS: Form I-130", "url": "https://www.uscis.gov/i-130"},
+        {"title": "USCIS: Removing conditions on residence based on marriage", "url": "https://uscis.gov/node/44447"},
+        {"title": "ICE: Marriage fraud", "url": "https://www.ice.gov/sites/default/files/documents/Document/2016/marriageFraudBrochure.pdf"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "eb5",
+      "group": "green_card",
+      "name": "EB-5: Investor",
+      "short": "A green card through a large investment that creates jobs.",
+      "fits": "A person who has a large amount of lawful money to invest. Not a realistic route for most students.",
+      "requirements": [
+        "Invest $1,050,000 in a new business, or $800,000 in a targeted employment area (a rural or high-unemployment area) or infrastructure project. The amounts can change.",
+        "The business creates or keeps at least 10 full-time jobs for qualified US workers.",
+        "You show the money came from a lawful source."
+      ],
+      "who_files": "You (self-petition).",
+      "steps": [
+        "Choose and check the investment with a lawyer.",
+        "Invest and document the source of the funds.",
+        "File the EB-5 petition with USCIS.",
+        "When a visa number is available, apply for the green card."
+      ],
+      "timeline": "Long. USCIS review and the visa number wait both take a long time for many countries.",
+      "risks": [
+        "You can lose your money. A green card is not guaranteed.",
+        "Scams are common. Check any project with a lawyer who does not work for the project."
+      ],
+      "ask_a_lawyer": [
+        "How do I check that an EB-5 project is real and safe?"
+      ],
+      "compare": {
+        "who_files": "You",
+        "job_offer": "No",
+        "perm": "No",
+        "main_proof": "$800,000 to $1,050,000 invested, 10 jobs, lawful funds",
+        "wait": "Birth country backlog; long reviews",
+        "big_risk": "You can lose the investment"
+      },
+      "sources": [
+        {"title": "USCIS: Green Card for Immigrant Investors", "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immigrant-investors"},
+        {"title": "USCIS: About the EB-5 visa classification", "url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fifth-preference-eb-5/about-the-eb-5-visa-classification"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "dv",
+      "group": "green_card",
+      "name": "Diversity Visa lottery (DV)",
+      "short": "A free yearly lottery for people from some countries. Pure luck.",
+      "fits": "Anyone born in an eligible country with at least a high school education (or 2 years of qualifying work). It costs nothing to enter, so it can run next to a real plan, but never rely on it.",
+      "requirements": [
+        "You are born in a country that is eligible that year, or one of your parents was born in an eligible country (with some conditions).",
+        "You have a high school education, or 2 years of work in the last 5 years in a job that needs at least 2 years of training or experience.",
+        "You enter during the entry period. Entry is free."
+      ],
+      "who_files": "You, on the official State Department website.",
+      "steps": [
+        "Check the official country list and the entry dates on travel.state.gov.",
+        "Submit one entry for yourself during the entry period.",
+        "Check your result on the official site only.",
+        "If selected, act fast: the process is quick and the visas run out."
+      ],
+      "timeline": "One draw per year. Selected people must finish within that fiscal year.",
+      "risks": [
+        "Being selected does not guarantee a visa.",
+        "Many scams copy the DV program. The entry is free, and only the official State Department site is real."
+      ],
+      "ask_a_lawyer": [
+        "If I am selected, how does it fit with my current status in the US?"
+      ],
+      "compare": {
+        "who_files": "You",
+        "job_offer": "No",
+        "perm": "No",
+        "main_proof": "High school or 2 years work; eligible country",
+        "wait": "Random draw each year",
+        "big_risk": "Luck, and scams"
+      },
+      "sources": [
+        {"title": "US State Department: DV-2026 instructions", "url": "https://travel.state.gov/content/dam/visas/Diversity-Visa/DV-Instructions-Translations/DV-2026-Instructions-Translations/DV%202026%20Plain%20Language%20Instructions%20and%20FAQs.pdf"},
+        {"title": "US State Department: DV-2026 selected entrants", "url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry/dv-2026-selected-entrants.html"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "o1",
+      "group": "work_visa",
+      "name": "O-1: Extraordinary ability work visa",
+      "short": "Not a green card. A work visa for people with strong recognition.",
+      "fits": "A person with strong recognition in their field who needs a work visa. Some people use it when the H-1B lottery is not an option, and build evidence for EB-1A or NIW at the same time.",
+      "requirements": [
+        "You show sustained national or international recognition in your field (O-1A covers sciences, business, education and sports).",
+        "You will keep working in your area of ability in the US. The job itself does not have to need an extraordinary person.",
+        "A US employer, or a US agent, files for you. You cannot file for yourself, but in some cases a company you own can file."
+      ],
+      "who_files": "A US employer or US agent (Form I-129).",
+      "steps": [
+        "Collect proof of your recognition.",
+        "A US employer or agent files Form I-129, up to 1 year before the start date.",
+        "If approved, you can work for the filer for the stated period."
+      ],
+      "timeline": "USCIS review takes weeks to months. Premium processing may be available.",
+      "risks": [
+        "It is temporary. It does not give permanent residence.",
+        "The evidence bar is high, similar in spirit to EB-1A."
+      ],
+      "ask_a_lawyer": [
+        "Would O-1 make sense for me, and how would it fit with a later green card case?"
+      ],
+      "compare": {
+        "who_files": "Employer or agent",
+        "job_offer": "Yes",
+        "perm": "No",
+        "main_proof": "Sustained recognition in the field",
+        "wait": "No visa number line (temporary visa)",
+        "big_risk": "Temporary; not a green card"
+      },
+      "sources": [
+        {"title": "USCIS: O-1 Visa", "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement"},
+        {"title": "USCIS: Nonimmigrant pathways for STEM employment", "url": "https://www.uscis.gov/working-in-the-united-states/stem-employment-pathways/nonimmigrant-pathways-for-stem-employment-in-the-united-states"}
+      ],
+      "last_checked": "2026-11-26"
+    }
+  ],
+  "visa_bulletin": {
+    "title": "Check the monthly Visa Bulletin for your birth country",
+    "text": "For work-based routes (EB-1, EB-2, EB-3, EB-5) the last wait is for a visa number, and it depends a lot on your country of birth. The dates move every month. For India and China the wait can be years.",
+    "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+  }
+}

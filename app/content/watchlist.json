@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "opt-fee-nprm",
+      "title": "Proposed OPT fee",
+      "status": "Proposed rule. Not in effect.",
+      "summary": "On October 8, 2026 DHS proposed a $70,000 fee for a student's first OPT and $30,000 for any later OPT, including STEM OPT. Schools would pay it to DHS and could pass it on to students or employers. Public comments were open through November 9, 2026. Comments on the related forms are due December 7, 2026.",
+      "effect_on_dates": "None right now.",
+      "as_of": "2026-11-26",
+      "link": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees"
+    },
+    {
+      "id": "duration-of-status",
+      "title": "End of \"duration of status\" (paused by a court)",
+      "status": "Final rule, paused by a court order.",
+      "summary": "A final rule published July 17, 2026 would give F-1 students a fixed admit-until date instead of duration of status, and cut the grace period after studies from 60 to 30 days. It was due to start September 15, 2026. A federal judge issued a preliminary injunction on September 14, 2026, so it is paused.",
+      "effect_on_dates": "This app uses the 60-day grace period. If the rule starts, grace periods become 30 days and the dates here will change.",
+      "as_of": "2026-11-26",
+      "link": "https://www.federalregister.gov/documents/2026/07/17/2026-14439/establishing-a-fixed-time-period-of-admission-and-an-extension-of-stay-procedure-for-nonimmigrant"
+    },
+    {
+      "id": "h1b-weighted",
+      "title": "Wage-weighted H-1B selection",
+      "status": "In effect since February 27, 2026.",
+      "summary": "The random H-1B lottery was replaced by a selection that gives more entries to higher wage levels. It was first used for the FY 2027 season.",
+      "effect_on_dates": "None. Registration is still held in March.",
+      "as_of": "2026-11-26",
+      "link": ""
+    },
+    {
+      "id": "h1b-100k",
+      "title": "$100,000 payment for some H-1B petitions",
+      "status": "Unclear. Sources disagree.",
+      "summary": "A 2025 presidential proclamation requires $100,000 for some new H-1B petitions for people outside the US. We found sources that say a federal court vacated it in June 2026, and another that says a federal judge upheld it. A new proclamation extended it in September 2026. F-1 students who change status inside the US were reported as exempt.",
+      "effect_on_dates": "None. Check the latest with your employer's lawyer.",
+      "as_of": "2026-11-26",
+      "link": ""
+    }
+  ]
+}

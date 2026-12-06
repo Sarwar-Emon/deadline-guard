@@ -1,0 +1,124 @@
+{
+  "title": "From student to green card",
+  "intro": "This is the usual road for an international student who wants to work and stay in the US. Not everyone follows every step. Rules change, so each step shows its sources and the date we last checked.",
+  "last_reviewed": "2026-11-26",
+  "steps": [
+    {
+      "id": "student",
+      "stage": "student",
+      "title": "F-1 student",
+      "length": "While you study",
+      "summary": "You study full time and keep your F-1 status. Everything after this step depends on keeping it clean.",
+      "you_do": [
+        "Stay enrolled full time. Ask your school (the DSO) before you drop below full time.",
+        "Keep your I-20 and your passport valid.",
+        "Tell your DSO when your address changes.",
+        "Work only with permission: on campus, or CPT or OPT after it is approved."
+      ],
+      "watch_out": [
+        "Working off campus without permission can end your status.",
+        "Your program end date on the I-20 sets all your OPT dates. Ask the DSO to fix it if it is wrong."
+      ],
+      "sources": [
+        {"title": "Study in the States: OPT", "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt"}
+      ]
+    },
+    {
+      "id": "opt",
+      "stage": "post_opt",
+      "title": "Post-completion OPT",
+      "length": "Up to 12 months",
+      "summary": "A work permit for a job in your field, right after you graduate.",
+      "you_do": [
+        "Ask your DSO for an OPT recommendation. You can ask from 90 days before your program end date.",
+        "File Form I-765 with USCIS within 30 days after the DSO enters the recommendation. USCIS must receive it no later than 60 days after your program end date.",
+        "Wait for your EAD card. Processing often takes 3 to 5 months. Premium processing may be available for an extra fee.",
+        "Start work only after the EAD is approved and the start date has come.",
+        "Report your job and any changes to your school."
+      ],
+      "watch_out": [
+        "If you file before the recommendation, or more than 30 days after it, USCIS denies the application and you lose the fee.",
+        "You may have at most 90 days of unemployment. Time outside the US counts as unemployed unless you work for a US employer.",
+        "After OPT ends you have a 60-day grace period."
+      ],
+      "sources": [
+        {"title": "Study in the States: OPT filing deadlines", "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt"}
+      ]
+    },
+    {
+      "id": "stem_opt",
+      "stage": "stem_opt",
+      "title": "STEM OPT extension",
+      "length": "24 more months",
+      "summary": "If your degree is on the DHS STEM list, you can add 24 months of OPT. This gives you more tries at the H-1B lottery.",
+      "you_do": [
+        "Check that your degree (CIP code) is on the STEM list.",
+        "Find an employer that uses E-Verify. Fill in the Form I-983 training plan together.",
+        "Ask your DSO for the STEM recommendation. File with USCIS in the last 90 days of your OPT and before it ends.",
+        "File a new I-983 and tell your DSO whenever you change employers.",
+        "Report to your DSO about every 6 months, and complete the evaluations at 12 and 24 months."
+      ],
+      "watch_out": [
+        "You may have at most 150 days of unemployment in total over all your OPT. The days you used in the first 12 months count.",
+        "Unpaid work and volunteering do not count as STEM OPT employment.",
+        "A second STEM extension is possible only with a higher degree level."
+      ],
+      "sources": [
+        {"title": "Study in the States: STEM OPT Hub", "url": "https://studyinthestates.dhs.gov/stem-opt-hub/stem-opt-extension-overview"}
+      ]
+    },
+    {
+      "id": "h1b",
+      "stage": "h1b",
+      "title": "H-1B work visa",
+      "length": "3 years, extendable to 6",
+      "summary": "A work status for jobs that need a degree. Your employer applies for you. Most employers go through a yearly selection (the lottery).",
+      "you_do": [
+        "Ask employers early in the year whether they sponsor H-1B. Your employer registers you in March.",
+        "Since February 2026 the selection is weighted by wage level. A higher offered wage gives more entries.",
+        "If you are selected, your employer files the petition from April 1.",
+        "While the petition is pending, cap-gap can keep your F-1 status and work permit going until April 1 of the next year, or until the H-1B starts."
+      ],
+      "watch_out": [
+        "Cap-gap works only if the petition asks for a change of status inside the US. If you travel abroad during cap-gap, you cannot come back in F-1 status.",
+        "A $100,000 payment, started by a presidential proclamation in 2025, applies to some new petitions for people outside the US. Sources said F-1 students who change status inside the US are exempt. Courts have ruled on it more than once, so check the latest.",
+        "Universities, non-profit research groups and government research groups are exempt from the lottery. These cap-exempt jobs can be worth a look."
+      ],
+      "sources": [
+        {"title": "USCIS: cap-gap extension", "url": "https://uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students"},
+        {"title": "Study in the States: F-1 cap-gap", "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-status/f-1-cap-gap-extension"}
+      ]
+    },
+    {
+      "id": "green_card",
+      "stage": "green_card",
+      "title": "Green card (permanent residence)",
+      "length": "Often years",
+      "summary": "Permanent residence through work. The wait depends a lot on the country you were born in.",
+      "you_do": [
+        "PERM (EB-2 or EB-3): your employer gets a prevailing wage, tests the job market, and files the labor certification. Then your employer files the I-140.",
+        "EB-2 National Interest Waiver (NIW): you can petition for yourself if your work is in the national interest.",
+        "EB-1: for people with extraordinary ability, outstanding researchers, or multinational managers.",
+        "When your priority date is current in the Visa Bulletin, you file the I-485 (inside the US) or go through a US consulate."
+      ],
+      "watch_out": [
+        "In the November 2026 Visa Bulletin, the EB-2 final action date was April 1, 2025 for most countries, but November 1, 2013 for India and October 1, 2021 for China. These dates move every month.",
+        "Check the monthly Visa Bulletin for your birth country before you plan.",
+        "Green card cases are where a good immigration lawyer matters most."
+      ],
+      "sources": [
+        {"title": "Visa Bulletin for November 2026 (US State Department)", "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-november-2026.html"}
+      ]
+    }
+  ],
+  "other_options": {
+    "title": "If the H-1B lottery does not work out",
+    "items": [
+      "Look for cap-exempt employers: universities, non-profit research organizations and government research organizations.",
+      "Use a second STEM OPT extension by finishing a higher degree.",
+      "Ask a lawyer about the O-1 visa, which is for people with extraordinary ability.",
+      "Ask about work for the same company in another country, then a transfer to the US later."
+    ],
+    "note": "Talk to an immigration lawyer about these. We only list them so you know the options exist."
+  }
+}

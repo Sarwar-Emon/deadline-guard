@@ -1,0 +1,269 @@
+{
+  "title": "Start from zero",
+  "intro": "You are not in the USA yet and you want to study here. This guide shows the steps in order, for a bachelor's degree after HSC or a master's degree after your bachelor's. Read all of it, or enter the term you want to start and get a start-by date for every step.",
+  "disclaimer": "General information, not legal advice. Universities set their own rules, and nobody can promise you admission or a visa. Only the school admits you, and only the US embassy decides your visa. Be careful with anyone who guarantees either one.",
+  "last_reviewed": "2026-11-26",
+  "date_note": "The start-by and finish-by dates are a suggested plan, not official deadlines. Each university has its own application deadlines, so always check those first.",
+  "paths": [
+    {
+      "id": "bachelor",
+      "title": "After HSC: bachelor's degree",
+      "summary": "You finished HSC (or equivalent) and want to start a bachelor's degree in the USA."
+    },
+    {
+      "id": "master",
+      "title": "After bachelor's: master's degree",
+      "summary": "You finished a bachelor's degree and want to start a master's degree in the USA."
+    }
+  ],
+  "steps": [
+    {
+      "id": "plan",
+      "title": "Choose your path and your start term",
+      "start_months_before": 18,
+      "finish_months_before": 15,
+      "summary": "Decide what you want to study, at which level, and when you want to start. Everything else is counted back from the start date.",
+      "you_do": [
+        "Pick a field and a level: bachelor's or master's.",
+        "Pick a start term, for example Fall 2027. Many students start in the fall.",
+        "Talk with your family or sponsor early about how the money will work."
+      ],
+      "path_notes": {
+        "bachelor": ["A bachelor's degree takes about four years, so plan the cost for all four."],
+        "master": ["Many master's programs are shorter. Check the length and cost of each program."]
+      },
+      "watch_out": [
+        "EducationUSA says to plan early: find best-fit schools, set your priorities, and start financial planning with your sponsors."
+      ],
+      "sources": [
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "shortlist",
+      "title": "Make a shortlist and check cost and funding",
+      "start_months_before": 15,
+      "finish_months_before": 12,
+      "summary": "Choose a small list of schools that fit your grades, your budget and your field. Check that each one is accredited and approved to enrol international students.",
+      "you_do": [
+        "Check that each school is SEVP-certified. Only SEVP-certified schools can enrol F-1 students. You can check on the Study in the States school search.",
+        "Check that each school is accredited. The US government does not accredit schools directly.",
+        "For each school, write down the yearly tuition, living costs, application fee, deadline, English score and test rules.",
+        "Look at scholarships and, for master's, assistantships."
+      ],
+      "path_notes": {
+        "bachelor": ["EducationUSA says undergraduate aid is very competitive and rarely covers more than tuition, so you must plan for living and other costs."],
+        "master": ["EducationUSA says graduate students often have more funding options, such as research or teaching assistantships that may cover tuition and give a monthly stipend."]
+      },
+      "watch_out": [
+        "EducationUSA says yearly tuition can range from about $15,000 to over $60,000, so the school you pick changes the cost a lot.",
+        "Your student visa generally does not allow work except on-campus jobs or approved practical training. On-campus jobs are limited and usually do not pay for tuition and living costs."
+      ],
+      "sources": [
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"},
+        {"title": "Study in the States: steps to apply", "url": "https://studyinthestates.dhs.gov/2012/12/steps-application-process"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "english",
+      "title": "English test (IELTS, TOEFL, PTE or another accepted test)",
+      "start_months_before": 14,
+      "finish_months_before": 10,
+      "summary": "Students from countries where English is not the main language, including Bangladesh, usually have to prove their English. Each school says which tests it accepts and what score it needs.",
+      "you_do": [
+        "Check the accepted tests and the minimum score on every school's international admissions page. Some schools accept other tests too.",
+        "Book the test early enough to retake it if you need a higher score.",
+        "Send your official score to each school, as the school instructs."
+      ],
+      "path_notes": {
+        "bachelor": ["Some schools use the minimum as a cutoff, and some offer English or pathway programs for students just below it. Ask the school."],
+        "master": ["Some graduate programs and assistantships ask for higher scores or higher speaking scores than the general minimum."]
+      },
+      "watch_out": [
+        "An IELTS score is valid for 2 years from the test date. Do not take it too early, or it may expire before you enrol.",
+        "IDP Bangladesh lists the standard IELTS fee as BDT 24,950. Fees can change.",
+        "Minimums differ between schools and between programs. Do not assume one score works everywhere."
+      ],
+      "sources": [
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"},
+        {"title": "IDP: IELTS validity", "url": "https://ielts.idp.com/singapore/about/ielts-validity"},
+        {"title": "IDP Bangladesh: IELTS test fee", "url": "https://www.idp.com/bangladesh/ielts/ielts-faqs/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "other_tests",
+      "title": "Other tests, only if your schools ask for them",
+      "start_months_before": 14,
+      "finish_months_before": 10,
+      "summary": "Some programs ask for an aptitude test, like the SAT or ACT for bachelor's programs, or the GRE or GMAT for some master's programs. Many schools do not require them, so check before you spend money.",
+      "you_do": [
+        "Check each program's page for test rules. The rules differ by school and by department.",
+        "If a test is optional, ask whether a good score helps with scholarships."
+      ],
+      "path_notes": {
+        "bachelor": ["Look for SAT or ACT rules on the first-year international admissions page."],
+        "master": ["Look for GRE or GMAT rules on the department's graduate admissions page. UT Arlington, for example, says the academic department decides whether GRE or GMAT scores are needed."]
+      },
+      "watch_out": [
+        "EducationUSA says each college sets its own score requirements for admission and scholarships."
+      ],
+      "sources": [
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"},
+        {"title": "UT Arlington: international graduate admissions (example)", "url": "https://www.uta.edu/admissions/apply/international-graduate"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "documents",
+      "title": "Prepare your documents",
+      "start_months_before": 12,
+      "finish_months_before": 9,
+      "summary": "Collect everything schools ask for. Some items take weeks, like certified transcripts and recommendation letters.",
+      "you_do": [
+        "Get certified copies of your school transcripts (certificates and mark sheets).",
+        "Ask for recommendation letters early. Give your teachers your resume, your goals and the deadlines.",
+        "Write your essay or statement of purpose. Make it about you, in your own words.",
+        "Keep your passport valid. The embassy asks for a passport valid for at least 6 months beyond your intended stay."
+      ],
+      "path_notes": {
+        "bachelor": ["Bring your SSC and HSC certificates and mark sheets. EducationUSA says recommendation letters are part of a strong undergraduate application, along with grades, test scores, essays and activities."],
+        "master": ["Bring your bachelor's transcript. Georgia State's College of Arts and Sciences, for example, asks for a statement of purpose, three recommendation letters and a resume or CV for some programs."]
+      },
+      "watch_out": [
+        "Documents not in English usually need an English translation. Ask each school what it accepts.",
+        "Never submit false documents or a letter someone else wrote for you. It can get you rejected or banned."
+      ],
+      "sources": [
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"},
+        {"title": "US Embassy Bangladesh: supporting documents", "url": "https://bd.usembassy.gov/supporting-documents/"},
+        {"title": "Georgia State College of Arts and Sciences: graduate requirements (example)", "url": "https://cas.gsu.edu/graduate-admissions/graduate-program-admissions-requirements/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "apply",
+      "title": "Apply to your schools",
+      "start_months_before": 10,
+      "finish_months_before": 8,
+      "summary": "Send your applications before each school's deadline, with the application fee and all documents.",
+      "you_do": [
+        "Write each school's deadline in one place and finish before it.",
+        "Submit the application, the fee and your documents.",
+        "Check your email often, including spam. Schools may ask for more documents."
+      ],
+      "path_notes": {
+        "bachelor": ["Some schools use the Common App. UT Arlington, for example, takes international undergraduate applications through the Common App."],
+        "master": ["Many master's programs have separate deadlines for each department, and some have only one start term a year."]
+      },
+      "watch_out": [
+        "The finish-by date here is only a guide. Deadlines are set by each school and can be earlier or later.",
+        "Application fees may not be refundable, so apply only where you have a real chance and can afford the fee."
+      ],
+      "sources": [
+        {"title": "Study in the States: steps to apply", "url": "https://studyinthestates.dhs.gov/2012/12/steps-application-process"},
+        {"title": "UT Arlington: undergraduate admissions catalog (example)", "url": "https://catalog.uta.edu/academicregulations/admissions/undergraduate/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "i20",
+      "title": "Get admitted, show your funds, and receive your I-20",
+      "start_months_before": 8,
+      "finish_months_before": 4,
+      "summary": "When a school admits you and you show enough money, it issues a Form I-20. You need this form for the SEVIS fee, the visa interview and entering the USA.",
+      "you_do": [
+        "Compare your offers and choose one school.",
+        "Send the school your financial documents. EducationUSA says your sponsor must show enough funds for the first year and a plan to support later years.",
+        "Check your I-20 against your passport. Your name and date of birth must match exactly. If not, ask the school's international office (DSO) to fix it."
+      ],
+      "path_notes": {
+        "bachelor": [],
+        "master": ["If you get an assistantship, ask the school how it appears on your I-20 and what you still need to show."]
+      },
+      "watch_out": [
+        "Every school that admits you may send you an I-20. Use only the I-20 from the school you will attend.",
+        "The I-20 lists tuition, expenses and your financial resources. Make sure the details are right."
+      ],
+      "sources": [
+        {"title": "Study in the States: international student life cycle", "url": "https://studyinthestates.dhs.gov/students/get-started/international-student-life-cycle"},
+        {"title": "Study in the States: Understanding the Form I-20", "url": "https://studyinthestates.dhs.gov/2025/07/sevp-form-series-understanding-the-form-i-20"},
+        {"title": "EducationUSA Bangladesh: how to apply (US Embassy)", "url": "https://bd.usembassy.gov/educationusa-frequently-asked-questions/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "sevis",
+      "title": "Pay the I-901 SEVIS fee",
+      "start_months_before": 4,
+      "finish_months_before": 3,
+      "summary": "After you get your I-20 and before your visa interview, pay the SEVIS fee and print the receipt.",
+      "you_do": [
+        "Pay the I-901 SEVIS fee on the official website, FMJFee.com, using your I-20.",
+        "Print the payment confirmation and keep it. You must carry the receipt to your visa interview."
+      ],
+      "path_notes": {"bachelor": [], "master": []},
+      "watch_out": [
+        "For most F-1 students the fee is $350. ICE says this fee is separate from the visa fee.",
+        "Use only the official site for payment."
+      ],
+      "sources": [
+        {"title": "ICE: I-901 SEVIS fee", "url": "https://www.ice.gov/sevis/i901"},
+        {"title": "Study in the States: students and the Form I-20", "url": "https://studyinthestates.dhs.gov/students/prepare/students-and-the-form-i-20"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "visa",
+      "title": "Apply for your F-1 visa and attend the interview",
+      "start_months_before": 4,
+      "finish_months_before": 2,
+      "summary": "Fill in the online DS-160 form, book your interview at the US Embassy, and attend with your documents.",
+      "you_do": [
+        "Complete and submit the DS-160 online. The barcode number on the confirmation page is needed to book the interview.",
+        "Book your interview at the US Embassy or Consulate in the country where you live, and pay the visa fee as the embassy tells you.",
+        "Set the privacy settings on all your social media profiles to public. The State Department instructs F, M and J visa applicants to do this.",
+        "Bring your passport, I-20, SEVIS fee receipt, DS-160 confirmation, appointment letter, visa fee receipt, and your financial documents. The Dhaka embassy lists three to twelve months of bank statements for student visa applicants."
+      ],
+      "path_notes": {"bachelor": [], "master": []},
+      "watch_out": [
+        "A student visa can be issued up to 365 days before the start of your program. You still cannot enter more than 30 days before the start date on your I-20.",
+        "Interviews are generally required, with limited exceptions. Appointment waiting times can be long, so book as soon as your I-20 and SEVIS fee are ready.",
+        "Answer questions honestly. A consular officer decides your visa, and no agent or school can promise it."
+      ],
+      "sources": [
+        {"title": "US State Department: Student visa", "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"},
+        {"title": "US State Department: expanded screening and vetting for student visa applicants", "url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/06/announcement-of-expanded-screening-and-vetting-for-visa-applicants"},
+        {"title": "US Embassy Bangladesh: supporting documents", "url": "https://bd.usembassy.gov/supporting-documents/"},
+        {"title": "US Embassy Bangladesh: DS-160", "url": "https://bd.usembassy.gov/30044/"}
+      ],
+      "last_checked": "2026-11-26"
+    },
+    {
+      "id": "arrive",
+      "title": "Travel and arrive",
+      "start_months_before": 2,
+      "finish_months_before": 0,
+      "summary": "Plan your travel, pack your documents in your hand luggage, and arrive in time for the start of your program.",
+      "you_do": [
+        "Carry your original I-20 (signed), passport with visa, SEVIS fee receipt and financial documents in your hand luggage.",
+        "Do not arrive more than 30 days before the program start date on your I-20.",
+        "After you arrive, contact your school's international office (DSO) to check in and ask about orientation and registration."
+      ],
+      "path_notes": {"bachelor": [], "master": []},
+      "watch_out": [
+        "Students may enter the USA up to 30 days before the program start date on their I-20, and are expected to show the original I-20 with an ink signature at the port of entry.",
+        "A rule that would change how long F-1 students can stay (a fixed admission period) was published in July 2026 and paused by a court. Check the Pathway and News pages for updates."
+      ],
+      "key_date": {"label": "Earliest day you may enter the USA", "days_before_start": 30},
+      "sources": [
+        {"title": "Study in the States: international student life cycle", "url": "https://studyinthestates.dhs.gov/students/get-started/international-student-life-cycle"},
+        {"title": "Study in the States: SEVP form series, Understanding the Form I-20", "url": "https://studyinthestates.dhs.gov/2025/07/sevp-form-series-understanding-the-form-i-20"},
+        {"title": "US Embassy Bangladesh: nonimmigrant visa issuance", "url": "https://bd.usembassy.gov/nonimmigrant-visa-issuance/"}
+      ],
+      "last_checked": "2026-11-26"
+    }
+  ]
+}
