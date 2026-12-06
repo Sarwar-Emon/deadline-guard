@@ -1,0 +1,17 @@
+# Render Blueprint: Deadline Guard as one free web service (website + API in one container).
+# The database lives on Neon (free, never expires). Paste its address as DATABASE_URL.
+services:
+  - type: web
+    name: deadline-guard
+    runtime: docker
+    plan: free
+    region: virginia           # same area as Neon AWS us-east-1
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: SECRET_KEY        # Render makes a long random secret for you
+        generateValue: true
+      - key: DATABASE_URL      # from Neon: postgresql://...neon.tech/neondb?sslmode=require&channel_binding=require
+        sync: false
